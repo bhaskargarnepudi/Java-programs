@@ -16,7 +16,7 @@ public class buttons {
         l.setBounds(50,150,200,30);
         add.addActionListener(e ->{
             int a=Integer.parseInt(t1.getText());
-            int b=Integer.parseInt(t1.getText());
+            int b=Integer.parseInt(t2.getText());
             l.setText("Sum"+(a+b));
 
         });
@@ -34,7 +34,7 @@ public class buttons {
         f.setLayout(null);
         f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         f.setVisible(true);
-
+        System.out.println("Bhaskar");
         
 
 
