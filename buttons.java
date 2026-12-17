@@ -35,7 +35,7 @@ public class buttons {
         f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         f.setVisible(true);
         System.out.println("Bhaskar");
-        
+        System.out.println("Balu");        
 
 
     }
